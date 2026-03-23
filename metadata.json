@@ -1,0 +1,5 @@
+{
+  "name": "BPL Cricket API",
+  "description": "A comprehensive API for Bangladesh Premier League (BPL) cricket data, including teams, players, matches, and standings.",
+  "requestFramePermissions": []
+}
